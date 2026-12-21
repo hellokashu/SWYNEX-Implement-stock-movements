@@ -1,0 +1,170 @@
+[
+  {
+    "movement_id": "MOVEMENT-0001",
+    "sku": "SKU-001",
+    "direction": "in",
+    "quantity": 11,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0002",
+    "sku": "SKU-002",
+    "direction": "out",
+    "quantity": 9,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0003",
+    "sku": "SKU-003",
+    "direction": "in",
+    "quantity": 12,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0004",
+    "sku": "SKU-004",
+    "direction": "in",
+    "quantity": 3,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0005",
+    "sku": "SKU-005",
+    "direction": "out",
+    "quantity": 3,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0006",
+    "sku": "SKU-006",
+    "direction": "in",
+    "quantity": 2,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0007",
+    "sku": "SKU-007",
+    "direction": "in",
+    "quantity": 4,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0008",
+    "sku": "SKU-008",
+    "direction": "out",
+    "quantity": 7,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0009",
+    "sku": "SKU-001",
+    "direction": "out",
+    "quantity": 1,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0010",
+    "sku": "SKU-002",
+    "direction": "out",
+    "quantity": 6,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0011",
+    "sku": "SKU-003",
+    "direction": "in",
+    "quantity": 7,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0012",
+    "sku": "SKU-004",
+    "direction": "in",
+    "quantity": 11,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0013",
+    "sku": "SKU-005",
+    "direction": "out",
+    "quantity": 10,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0014",
+    "sku": "SKU-006",
+    "direction": "in",
+    "quantity": 6,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0015",
+    "sku": "SKU-007",
+    "direction": "in",
+    "quantity": 1,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0016",
+    "sku": "SKU-008",
+    "direction": "in",
+    "quantity": 1,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0017",
+    "sku": "SKU-001",
+    "direction": "in",
+    "quantity": 4,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0018",
+    "sku": "SKU-002",
+    "direction": "out",
+    "quantity": 8,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0019",
+    "sku": "SKU-003",
+    "direction": "in",
+    "quantity": 1,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0020",
+    "sku": "SKU-004",
+    "direction": "out",
+    "quantity": 5,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0021",
+    "sku": "SKU-005",
+    "direction": "in",
+    "quantity": 10,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0022",
+    "sku": "SKU-006",
+    "direction": "in",
+    "quantity": 10,
+    "warehouse": "WH-A"
+  },
+  {
+    "movement_id": "MOVEMENT-0023",
+    "sku": "SKU-007",
+    "direction": "out",
+    "quantity": 1,
+    "warehouse": "WH-B"
+  },
+  {
+    "movement_id": "MOVEMENT-0024",
+    "sku": "SKU-008",
+    "direction": "in",
+    "quantity": 4,
+    "warehouse": "WH-A"
+  }
+]
